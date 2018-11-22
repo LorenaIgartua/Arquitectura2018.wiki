@@ -35,10 +35,10 @@ Como se observa del diagrama, se implementaron 5 entidades:
 * Usuario, para referirse a las personas que participan del congreso, ya sea en su rol de autor de un trabajo, o de evaluador de alguno de los trabajos presentados. Esta entidad tiene relacion de tipo ManyToMany tanto con la entidad Tema como con la entidad Trabajo, generando esto las tablas usuario-tema y trabajo-usuario en nuestra Base de Datos (en la relacion con trabajo, el dueño es la entidad Trabajo, y Usuario la mapea con el atributo autores).
 * Trabajo, para referirse a los articulos, posters o resumenes presentados en el congreso. Esta entidad tiene relacion de tipo ManyToMany tanto con la entidad Tema como con la entidad Trabajo, generando esto las tablas trabajo-tema y trabajo-usuario en nuestra Base de Datos.
 * Evaluacion, para indicar el nuevo objeto que se genera al designar a un usuario como evaluador de un trabajo. Para que esto ocurra, el usuario debe cumplir determinadas condiciones, a saber:
-* * que no trabaje en la misma empresa que alguno de los autores del trabajo.
-* * que conozca uno de los temas a que se refiere el trabajo a asignar, en cado que un trabajo de tipo Poster.
-* * que conozca todos los temas a que se refiere el trabajo a asignar, en cado que un trabajo de tipo No Poster.
-* * que no tenga mas de 3 evaluaciones asignadas.
+   * que no trabaje en la misma empresa que alguno de los autores del trabajo.
+   * que conozca uno de los temas a que se refiere el trabajo a asignar, en cado que un trabajo de tipo Poster.
+   * que conozca todos los temas a que se refiere el trabajo a asignar, en cado que un trabajo de tipo No Poster.
+   * que no tenga mas de 3 evaluaciones asignadas.
 A su vez, cada trabajo puede tener, como maximo, 3 evaluadores designados.
 
 Definidas las entidades, con sus tags para mapear a la Base de Datos, y sus metodos get y set, se procedio a implementar los servicios que permitan persistir, leer (todos, o uno en particular), borrar y actualizar los objetos. Para esto, se utilizo la interfaz DAO, que definia esos metodos, y se creo un Servicio para cada entidad previamente definida. A los metodos de la interfaz, se agregaron otros que requeria la aplicacion, en orden de satisfacer servicios puntuales.
