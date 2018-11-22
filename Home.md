@@ -10,5 +10,5 @@ Conforme lo requerido, debiamos desarrollar un sistema que ayude a asignar evalu
 Tecnologias y Patrones usados
 Como punto de partida, definimos las entidades que ibamos a necesitar, y sus atributos. Determinadas las entidades, se aplico el esquema ORM para su persistencia, utilizando como proveedor JPA a Hivernete. La Base de Datos que utilizamos es MySQL. A su vez, y considerando el uso del patron de diseño DAO para aislar la aplicación de la tecnología de persistencia Java subyacente (Hivernete). El esquema de la aplicacion es este:
 
-
+![cuadro esquema entrega 1](https://github.com/LorenaIgartua/Arquitectura2018/blob/master/images/arquit1.png)
 # 
