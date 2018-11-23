@@ -1,5 +1,5 @@
 # TRABAJO PRACTICO ESPECIAL
-## Introduccion
+[[## Introduccion]]
 
 Conforme lo requerido, debiamos desarrollar un sistema que ayude a asignar evaluadores a los trabajos enviados a un congreso. Estas asignaciones tenian limitaciones, tales como que el evaluador designado debia haber declarado conocimiento en todos los temas del trabajo, especificados en sus palabras claves. Para el caso de los posters, bastaba que el evaluador tenga conocimiento en uno de los temas del poster, o sea, en una de las palabras clave. A su vez, se debe controlar que el evaluador designado no coincida con alguno de los autores del trabajo, o alguno de sus compañeros de trabajo. Se debia definir e implementar las clases que modelen el sistema y su persistencia. Con eso en funcionamiento, debiamos exponer los servicios implementados mediante una interfaz REST.
 
