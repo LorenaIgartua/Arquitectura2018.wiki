@@ -1,5 +1,5 @@
 # TRABAJO PRACTICO ESPECIAL
-## Introduccion
+{{## Introduccion}}
 
 Conforme lo requerido, debiamos desarrollar un sistema que ayude a asignar evaluadores a los trabajos enviados a un congreso. Estas asignaciones tenian limitaciones, tales como que el evaluador designado debia haber declarado conocimiento en todos los temas del trabajo, especificados en sus palabras claves. Para el caso de los posters, bastaba que el evaluador tenga conocimiento en uno de los temas del poster, o sea, en una de las palabras clave. A su vez, se debe controlar que el evaluador designado no coincida con alguno de los autores del trabajo, o alguno de sus compañeros de trabajo. Se debia definir e implementar las clases que modelen el sistema y su persistencia. Con eso en funcionamiento, debiamos exponer los servicios implementados mediante una interfaz REST.
 
@@ -86,3 +86,9 @@ Como se observa del diagrama de clases, se distinguen 3 capas en la aplicacion, 
 Se solicita implementar en Java con SpringBoot un microservicio que permita retornar todos los trabajos enviados por un autor determinado. Para esto, se creo el proyecto en SprinBoot. Cuando éste estuvo en funcionamiento, y conectado al Tomcat, se procedio a incorporar las clases para satisfacer al servicio solicitado. Se agregaron las entidades, se genero el repositorio que conecta con la Base de Datos, se implemento el servicio para usar ese repositorio, y, finalmente, el controler REST, que determinaba la URL para invocar el servicio. De esta manera, si queremos conocer los trabajos enviados por el usurio con id 23, la URL es la siguiente:
 
 [http://localhost:8080/usuarios/23/trabajos](http://localhost:8080/usuarios/23/trabajos)
+
+
+## Como instalarlo
+
+En el repositorio [https://github.com/LorenaIgartua/Arquitectura2018/](https://github.com/LorenaIgartua/Arquitectura2018/) se guardo la carpeta CONGRESO, que contiene todo el codigo solicitado. Descargado el repositorio, esta carpeta debe importarse a Eclipse. Se indica Run As > Run on Server, y estará corriendo en el puerto 8080 de nuestro Tomcat. Para probar los test, luego de ponerlo en accion, indicar Run As > JUnit Test.
+La Base de Datos creada es MySQL, con user root y sin password. Se implemento para que, cada vez que corrieramos la aplicacion, la Base de Datos se creara y borrara.
