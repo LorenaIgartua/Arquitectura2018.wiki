@@ -91,4 +91,21 @@ Se solicita implementar en Java con SpringBoot un microservicio que permita reto
 ## Como instalarlo
 
 En el repositorio [https://github.com/LorenaIgartua/Arquitectura2018/](https://github.com/LorenaIgartua/Arquitectura2018/) se guardo la carpeta CONGRESO, que contiene todo el codigo solicitado. Descargado el repositorio, esta carpeta debe importarse a Eclipse. Se indica Run As > Run on Server, y estará corriendo en el puerto 8080 de nuestro Tomcat. Para probar los test, luego de ponerlo en accion, indicar Run As > JUnit Test.
-La Base de Datos creada es MySQL, con user root y sin password. Se implemento para que, cada vez que corrieramos la aplicacion, la Base de Datos se creara y borrara.
+La Base de Datos creada es MySQL, con user root y sin password. 
+Los test que se implementaron son los siguientes:
+
+* testCrearEmpresas(),
+* testCrearTemas(),
+* testCrearUsuarios(), que cumple el punto i. Crear usuarios.
+* testCrearTrabajos(), que cumple el punto ii. Crear trabajos de investigación.
+* testUpdateUsuario(), que cumple el punto iii. Modificación de datos de usuario.
+* testAsignarTrabajoAEvaluadores(), que cumple el punto iv. Asignar un trabajo a un revisor, chequeando las restricciones.
+* testGetTrabajosDeUnAutor(), que cumple el punto v. Retornar todas los trabajos enviados por un autor determinado.
+* testGetTrabajosDeUnRevisorEnRangoFechas(), que cumple el punto  vi. Retornar todas los trabajos revisados por un revisor determinado dado un rango de fechas. 
+Dentro de cada metodo, se realizan diversos controles, en orden a chequear la persistencia en la Base de Datos, y la respuesta a cada request realizado.
+Uno de los controles resulta en comparar si la cantidad de elementos persistidos en un tabla especifica (por ejemplo, usuarios), coincide con la cantidad de json enviados. Por esto, si el test se corre mas de una vez, sin reiniciar la conexion, dara error.
+
+Para instalar el microservicio, se debe importar al Spring Tool Suite la carpeta MicroAPI. Se activa Run As > Srping Boot App, y la API estara en condiciones de ser consumida. Se realizo un test, que realiza un request y controla el status 200.
+
+
+
