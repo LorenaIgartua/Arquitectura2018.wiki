@@ -1,0 +1,4 @@
+### Microservicio
+Se solicita implementar en Java con SpringBoot un microservicio que permita retornar todos los trabajos enviados por un autor determinado. Para esto, se creo el proyecto en SprinBoot. Cuando éste estuvo en funcionamiento, y conectado al Tomcat, se procedio a incorporar las clases para satisfacer al servicio solicitado. Se agregaron las entidades, se genero el repositorio que conecta con la Base de Datos, se implemento el servicio para usar ese repositorio, y, finalmente, el controler REST, que determinaba la URL para invocar el servicio. De esta manera, si queremos conocer los trabajos enviados por el usurio con id 23, la URL es la siguiente:
+
+[http://localhost:8080/usuarios/23/trabajos](http://localhost:8080/usuarios/23/trabajos)
