@@ -1,14 +1,12 @@
 # TRABAJO PRACTICO ESPECIAL
 ## Introduccion
 
-## TRABAJO PRACTICO ESPECIAL
-### Introduccion
 Conforme lo requerido, debiamos desarrollar un sistema que ayude a asignar evaluadores a los trabajos enviados a un congreso. Estas asignaciones tenian limitaciones, tales como que el evaluador designado debia haber declarado conocimiento en todos los temas del trabajo, especificados en sus palabras claves. Para el caso de los posters, bastaba que el evaluador tenga conocimiento en uno de los temas del poster, o sea, en una de las palabras clave. A su vez, se debe controlar que el evaluador designado no coincida con alguno de los autores del trabajo, o alguno de sus compañeros de trabajo. Se debia definir e implementar las clases que modelen el sistema y su persistencia. Con eso en funcionamiento, debiamos exponer los servicios implementados mediante una interfaz REST.
 
 
 
 
-### Desarrollo
+## Desarrollo
 Tecnologias y Patrones usados
 Como punto de partida, definimos las entidades que ibamos a necesitar, y sus atributos. Determinadas las entidades, se aplico el esquema ORM para su persistencia, utilizando como proveedor JPA a Hivernete. La Base de Datos que utilizamos es MySQL. A su vez, y considerando el uso del patron de diseño DAO para aislar la aplicación de la tecnología de persistencia Java subyacente (Hivernete). El esquema de la aplicacion es este:
 
@@ -21,7 +19,8 @@ A este esquema, y conforme se requirio para la segunda etapa del proyecto, debia
 
 Esto implico desarrollar mas clases y mas servicios, denominados RESTController, uno para cada entidad definida.
 
-### Aplicacion
+## Aplicacion
+
 Con todo esto, el diagrama de Entidad-Relacion obtenido es el siguiente:
 
 ![DER](https://github.com/LorenaIgartua/Arquitectura2018/blob/master/images/Congreso-2018-11-15_17_20.png)
@@ -83,7 +82,7 @@ Como se observa del diagrama de clases, se distinguen 3 capas en la aplicacion, 
 
 ![Diagrama de componentes y conectores](https://github.com/LorenaIgartua/Arquitectura2018/blob/master/images/conectores.png)
 
-### Microservicio
+## Microservicio
 Se solicita implementar en Java con SpringBoot un microservicio que permita retornar todos los trabajos enviados por un autor determinado. Para esto, se creo el proyecto en SprinBoot. Cuando éste estuvo en funcionamiento, y conectado al Tomcat, se procedio a incorporar las clases para satisfacer al servicio solicitado. Se agregaron las entidades, se genero el repositorio que conecta con la Base de Datos, se implemento el servicio para usar ese repositorio, y, finalmente, el controler REST, que determinaba la URL para invocar el servicio. De esta manera, si queremos conocer los trabajos enviados por el usurio con id 23, la URL es la siguiente:
 
 [http://localhost:8080/usuarios/23/trabajos](http://localhost:8080/usuarios/23/trabajos)
