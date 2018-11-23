@@ -102,6 +102,7 @@ Los test que se implementaron son los siguientes:
 * testAsignarTrabajoAEvaluadores(), que cumple el punto iv. Asignar un trabajo a un revisor, chequeando las restricciones.
 * testGetTrabajosDeUnAutor(), que cumple el punto v. Retornar todas los trabajos enviados por un autor determinado.
 * testGetTrabajosDeUnRevisorEnRangoFechas(), que cumple el punto  vi. Retornar todas los trabajos revisados por un revisor determinado dado un rango de fechas. 
+
 Dentro de cada metodo, se realizan diversos controles, en orden a chequear la persistencia en la Base de Datos, y la respuesta a cada request realizado.
 Uno de los controles resulta en comparar si la cantidad de elementos persistidos en un tabla especifica (por ejemplo, usuarios), coincide con la cantidad de json enviados. Por esto, si el test se corre mas de una vez, sin reiniciar la conexion, dara error.
 
